@@ -11,6 +11,7 @@ const start = document.getElementById('start');
 const count = document.getElementById('count');
 
 // Git test
+//
 //課題
 const scorecount = document.getElementById("scorecount");
 
